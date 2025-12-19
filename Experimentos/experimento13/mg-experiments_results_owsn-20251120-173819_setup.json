@@ -1,0 +1,1 @@
+{"NombredelExperimento": "Experimento 13, 10 nodos ruido natural sin IA", "FechaExperimento": "20/11/2025", "noise_list": [164], "nodes_list": [225, 202, 267, 285, 77, 87, 192, 182], "useai": false, "dagroots_list": [245], "subexp_duration": 120, "exp_duration": 130, "site": "grenoble", "metadata": ["Prueba 2, 10 nodos distancia aprox 10 nodos, 2h"]}
